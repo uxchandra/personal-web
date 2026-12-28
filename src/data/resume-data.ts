@@ -10,7 +10,7 @@ export const RESUME_DATA: ResumeData = {
     "I have 2 years of experience in the field of Software Development in the automotive industry. My expertise involves developing the end-to-end web applications such as formulating needs analysis, designing databases, user interfaces, and delivering internal systems that support daily business operations, using several technologies such as Laravel, PHP, JavaScript, React, MySQL, and many more. I also handle DevOps tasks ranging from version control with Git to application deployment and server maintenance. I am a tech savvy person. Skilled & fast in learning new technologies and turning user needs into practical digital solutions.",
   avatar,
   // Change this to the real address once the site is deployed.
-  siteUrl: "http://localhost:3000",
+  siteUrl: "https://chandraa.dev",
   contact: {
     email: "chandratz.dev@gmail.com",
     tel: "+6289676366158",
