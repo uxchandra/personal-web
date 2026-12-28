@@ -98,7 +98,8 @@ export const RESUME_DATA: ResumeData = {
       location: "Jakarta, Indonesia",
       link: "https://stmi.ac.id/",
       degree:
-        "Bachelor of Applied Science in Automotive Industry Information Systems - GPA: 3.81/4.00",
+        "Bachelor of Applied Science in Automotive Industry Information Systems",
+      gpa: "3.81/4.00",
       start: "2022",
       end: "2026",
     },

@@ -25,6 +25,7 @@ export interface EducationEntry {
   location?: string;
   link?: string;
   degree: string;
+  gpa?: string;
   start: string;
   end: string | null;
 }

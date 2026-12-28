@@ -9,7 +9,7 @@ interface EducationItemProps {
 }
 
 function EducationItem({ education }: EducationItemProps) {
-  const { school, location, link, start, end, degree } = education;
+  const { school, location, link, start, end, degree, gpa } = education;
 
   return (
     <>
@@ -40,6 +40,11 @@ function EducationItem({ education }: EducationItemProps) {
       <div className="mt-1.5 text-sm text-body print:mt-1 print:text-[12px] print:leading-tight">
         {degree}
       </div>
+      {gpa && (
+        <div className="mt-1 text-sm text-body print:mt-0.5 print:text-[12px] print:leading-tight">
+          GPA: {gpa}
+        </div>
+      )}
     </>
   );
 }
