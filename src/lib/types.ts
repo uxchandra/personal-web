@@ -10,20 +10,36 @@ export interface SocialLink {
 
 export interface WorkEntry {
   company: string;
-  link: string;
+  location?: string;
+  link?: string;
   badges: string[];
   title: string;
   start: string;
   end: string | null;
-  description: string;
+  description?: string;
   highlights?: string[];
 }
 
 export interface EducationEntry {
   school: string;
+  location?: string;
+  link?: string;
   degree: string;
   start: string;
   end: string | null;
+}
+
+export interface SkillGroup {
+  category: string;
+  items: string[];
+}
+
+export interface Certification {
+  title: string;
+  issuer: string;
+  date: string;
+  description: string;
+  link?: string;
 }
 
 export interface Project {
@@ -49,6 +65,8 @@ export interface ResumeData {
   };
   education: EducationEntry[];
   work: WorkEntry[];
-  skills: string[];
+  skills: SkillGroup[];
+  certifications: Certification[];
   projects: Project[];
+  references: string;
 }

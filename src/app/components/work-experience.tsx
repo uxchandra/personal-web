@@ -11,6 +11,10 @@ interface CompanyLinkProps {
 }
 
 function CompanyLink({ company, link }: CompanyLinkProps) {
+  if (!link) {
+    return <span>{company}</span>;
+  }
+
   return (
     <a
       className="hover:underline"
@@ -30,8 +34,17 @@ interface WorkExperienceItemProps {
 }
 
 function WorkExperienceItem({ work }: WorkExperienceItemProps) {
-  const { company, link, badges, title, start, end, description, highlights } =
-    work;
+  const {
+    company,
+    location,
+    link,
+    badges,
+    title,
+    start,
+    end,
+    description,
+    highlights,
+  } = work;
 
   return (
     <>
@@ -39,6 +52,12 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
         <div className="flex items-baseline justify-between gap-x-2">
           <h3 className="text-sm font-medium leading-snug print:leading-none">
             <CompanyLink company={company} link={link} />
+            {location && (
+              <span className="font-normal text-muted-foreground">
+                {" - "}
+                {location}
+              </span>
+            )}
           </h3>
           <DateRange start={start} end={end} label="Employment period" />
         </div>
@@ -49,7 +68,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
       <div className="mt-1.5 text-pretty text-xs text-body print:mt-0.5 print:text-[10px] print:leading-tight">
         {description}
         {highlights && highlights.length > 0 && (
-          <ul className="list-inside list-disc">
+          <ul className="list-outside list-disc space-y-0.5 pl-4 print:space-y-0">
             {highlights.map((highlight) => (
               <li key={highlight}>{highlight}</li>
             ))}

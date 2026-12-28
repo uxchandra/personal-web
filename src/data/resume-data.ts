@@ -2,172 +2,141 @@ import type { ResumeData } from "@/lib/types";
 import avatar from "./avatar.jpg";
 
 export const RESUME_DATA: ResumeData = {
-  name: "Bartosz Jarocki",
-  location: "Wrocław, Poland, CET",
-  locationLink: "https://www.google.com/maps/place/Wrocław",
-  about: "Full Stack Engineer building products from the ground up.",
+  name: "Chandra Aditya Rahman",
+  location: "Bekasi, Indonesia",
+  locationLink: "https://www.google.com/maps/place/Bekasi",
+  about: "IT | Software Developer | DevOps",
   summary:
-    "Full Stack Engineer with 15+ years of experience and 10+ years working remotely. Building high-performance web applications, leading distributed teams, and creating open source tools used by thousands of developers.",
+    "I have 2 years of experience in the field of Software Development in the automotive industry. My expertise involves developing the end-to-end web applications such as formulating needs analysis, designing databases, user interfaces, and delivering internal systems that support daily business operations, using several technologies such as Laravel, PHP, JavaScript, React, MySQL, and many more. I also handle DevOps tasks ranging from version control with Git to application deployment and server maintenance. I am a tech savvy person. Skilled & fast in learning new technologies and turning user needs into practical digital solutions.",
   avatar,
-  siteUrl: "https://cv.jarocki.me",
-  personalWebsiteUrl: "https://jarocki.me",
+  // Change this to the real address once the site is deployed.
+  siteUrl: "http://localhost:3000",
   contact: {
-    email: "bartosz.jarocki@hey.com",
-    tel: "+48530213401",
+    email: "chandratz.dev@gmail.com",
+    tel: "+6289676366158",
     social: [
       {
-        name: "GitHub",
-        url: "https://github.com/BartoszJarocki",
-        icon: "github",
-      },
-      {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/bjarocki/",
+        url: "https://www.linkedin.com/in/chandratz/",
         icon: "linkedin",
-      },
-      {
-        name: "X",
-        url: "https://x.com/BartoszJarocki",
-        icon: "x",
       },
     ],
   },
-  education: [
+  skills: [
     {
-      school: "Wrocław University of Technology",
-      degree: "Bachelor's Degree in Control systems engineering and Robotics",
-      start: "2007",
-      end: "2010",
+      category: "Development Skills",
+      items: [
+        "Needs Analysis",
+        "Database Design",
+        "User Interface Design",
+        "Web Development (Laravel, Livewire, PHP, JavaScript, React, Tailwind CSS, MySQL)",
+        "Mobile Development (Flutter, Kotlin)",
+        "REST API Development",
+      ],
+    },
+    {
+      category: "Support Technical Skills",
+      items: [
+        "Application Deployment",
+        "Server Maintenance",
+        "Photo & Video Editing",
+        "Microsoft Office (Word, Excel, PowerPoint)",
+        "AI-Assisted Development",
+      ],
+    },
+    {
+      category: "Soft Skills",
+      items: [
+        "Analytical Thinking",
+        "Problem Solving",
+        "Teamwork",
+        "Fast Learning",
+      ],
+    },
+    {
+      category: "Languages",
+      items: ["Indonesian (Native)", "English (Intermediate)"],
     },
   ],
   work: [
     {
-      company: "Motion",
-      link: "https://motionapp.com/",
-      badges: ["Remote", "AI", "React", "Next.js", "TypeScript", "AdonisJS"],
-      title: "Senior Software Engineer",
-      start: "2025",
+      company: "PT Sari Takagi Elok Produk",
+      location: "Bekasi, Indonesia",
+      badges: ["Laravel", "React", "MySQL", "Git", "GitHub"],
+      title: "Software Developer",
+      start: "Feb 2026",
       end: null,
-      description:
-        "Building an internal AI agents platform that enables marketing teams to create and manage AI-powered workflows.",
-    },
-    {
-      company: "Film.io",
-      link: "https://film.io",
-      badges: ["Remote", "React", "Next.js", "TypeScript", "Node.js"],
-      title: "Software Architect",
-      start: "2024",
-      end: "2025",
-      description:
-        "Led technical architecture of a blockchain-based film funding platform.",
       highlights: [
-        "Architected migration from CRA to Next.js for improved performance, SEO, and DX",
-        "Established release process enabling faster deployments and reliable rollbacks",
-        "Implemented system-wide monitoring and security improvements",
+        "Identifying user needs through discussions and direct observation of the workflow.",
+        "Developing a system plan consists of objective, business process flow, database structure, user interface, user roles, and access permissions.",
+        "Designing and developing web-based internal systems (including digital approval, purchasing, and supplier invoicing) using Laravel, React, and MySQL to support the daily operations of an automotive stamping parts manufacturer.",
+        "Managing source code with Git and GitHub, and handling application deployment and server maintenance to ensure all systems work well.",
+        "Facilitating the digitalization of purchasing and invoicing processes, from purchase orders and goods receipt to invoice submission by suppliers.",
+        "Developing supporting features for several needs such as barcode and QR code scanning, label and document printing, PDF and Excel reports, multi-level approval, stock taking, department budgeting, activity logs, role-based access, monitoring dashboards, and many more.",
       ],
     },
     {
-      company: "Parabol",
-      link: "https://parabol.co",
-      badges: [
-        "Remote",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "GraphQL",
-        "Tailwind CSS",
-      ],
-      title: "Senior Full Stack Developer",
-      start: "2021",
-      end: "2024",
-      description:
-        "Led a product squad building an enterprise agile meeting platform.",
+      company: "PT Sari Takagi Elok Produk",
+      location: "Bekasi, Indonesia",
+      badges: ["Laravel", "MySQL"],
+      title: "Software Developer Intern",
+      start: "Feb 2025",
+      end: "Feb 2026",
       highlights: [
-        "Built design system with Tailwind CSS, improving development speed and time to market",
-        "Implemented engineering practices: PR automation, code review guidelines, and workflows",
-        "Open source contributions to Relay DevTools and React i18n tooling",
+        "Learning the workflow of related departments as the basis for system development.",
+        "Designing database structures and user interfaces for new web-based systems.",
+        "Developing a warehouse management system using Laravel and MySQL, covering incoming goods, outgoing goods, stock history, and stock reports.",
+        "Developing an order monitoring system using Laravel to help related departments track the progress of each order in one place.",
+        "Developing a machine monitoring system using Laravel to provide machine information that is easier to access and follow up.",
+        "Conducting system testing, fixing bugs, and making continuous improvements to the systems based on feedback from the users.",
       ],
-    },
-    {
-      company: "Clevertech",
-      link: "https://clevertech.biz",
-      badges: ["Remote", "React", "TypeScript", "Node.js", "Android", "Kotlin"],
-      title: "Lead Android Developer → Full Stack Developer",
-      start: "2015",
-      end: "2021",
-      description:
-        "Transitioned from mobile to full-stack development while leading distributed teams across multiple client projects.",
-      highlights: [
-        "Led frontend team at Evercast, building real-time platform supporting 30+ users per room with HD streaming and collaboration tools",
-        "Developed offline-first Android app for DKMS, improving donor registration process",
-        "Led development teams across multiple successful client projects",
-      ],
-    },
-    {
-      company: "Jojo Mobile",
-      link: "https://bsgroup.eu/",
-      badges: ["On Site", "Android", "Java", "Kotlin"],
-      title: "Android Developer → Lead Android Developer",
-      start: "2012",
-      end: "2015",
-      description:
-        "First Android developer, grew and led a team of 15+ engineers. Established mobile engineering culture and delivery processes.",
-      highlights: [
-        "Developed apps for major Polish companies including LOT, Polskie Radio, and Agora",
-        "Built and mentored high-performing mobile development team",
-      ],
-    },
-    {
-      company: "Nokia Siemens Networks",
-      link: "https://www.nokia.com",
-      badges: ["On Site", "C/C++", "LTE", "Agile"],
-      title: "C/C++ Developer",
-      start: "2010",
-      end: "2012",
-      description:
-        "Developed software for LTE base stations at enterprise scale. Built strong foundations in software architecture, testing practices, and cross-team collaboration.",
     },
   ],
-  skills: [
-    "React/Next.js",
-    "TypeScript",
-    "Node.js",
-    "AI/LLMs",
-    "Tailwind CSS",
-    "Design Systems",
-    "WebRTC",
-    "WebSockets",
-    "GraphQL",
-    "System Architecture",
-    "Remote Team Leadership",
+  education: [
+    {
+      school: "Politeknik STMI Jakarta",
+      location: "Jakarta, Indonesia",
+      link: "https://stmi.ac.id/",
+      degree:
+        "Bachelor of Applied Science in Automotive Industry Information Systems - GPA: 3.81/4.00",
+      start: "2022",
+      end: "2026",
+    },
   ],
-  projects: [
+  certifications: [
     {
-      title: "Monito",
-      techStack: ["TypeScript", "Next.js", "AI", "Browser Extension"],
-      description: "Autonomous QA AI agent for web applications",
-      link: "https://monito.dev/",
-    },
-    {
-      title: "43frames",
-      techStack: ["TypeScript", "Next.js", "AI"],
-      description: "AI-powered image and video generation studio",
-      link: "https://43frames.com/",
-    },
-    {
-      title: "Minimalist CV",
-      techStack: ["TypeScript", "Next.js", "Tailwind CSS"],
+      title: "Git and GitHub Essentials",
+      issuer: "IBM / Coursera",
+      date: "Feb 2024",
       description:
-        "Open source, print-friendly CV template. 9,600+ stars on GitHub",
-      link: "https://github.com/BartoszJarocki/cv",
+        "Version Control, Repositories & Branches, Pull Requests, Merge Operations",
+      link: "https://www.credly.com/badges/de38275f-7113-4872-89f5-473879cdafa6",
+    },
+    {
+      title: "Introduction to Android Mobile Application Development",
+      issuer: "Meta / Coursera",
+      date: "Feb 2024",
+      description: "Kotlin, Android Studio, Mobile Application Development",
+      link: "https://www.coursera.org/account/accomplishments/verify/23FE5KG3XA5D",
+    },
+    {
+      title: "Web Development",
+      issuer: "Google Developer Student Clubs UIN Jakarta",
+      date: "Feb 2024",
+      description: "Front-End and Backend Development, API Integration",
     },
   ],
+  // Empty sections are hidden. Add entries here to show side projects.
+  projects: [],
+  references: "Contact person available by request",
 };
 
 export const SECTION_TITLES = {
-  summary: "About",
-  work: "Work Experience",
-  education: "Education",
-  skills: "Skills",
+  summary: "Profile Summary",
+  skills: "Competencies & Abilities",
+  work: "Working Experiences",
+  education: "Education Background",
+  certifications: "Certifications",
   projects: "Side projects",
+  references: "References",
 } satisfies Partial<Record<keyof ResumeData, string>>;

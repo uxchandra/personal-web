@@ -2,9 +2,11 @@ import { CommandMenu } from "@/components/command-menu";
 import { RESUME_DATA } from "@/data/resume-data";
 import { getContactLinks } from "@/lib/resume";
 import { generateResumeStructuredData } from "@/lib/structured-data";
+import { Certifications } from "./components/certifications";
 import { Education } from "./components/education";
 import { Header } from "./components/header";
 import { Projects } from "./components/projects";
+import { References } from "./components/references";
 import { Skills } from "./components/skills";
 import { Summary } from "./components/summary";
 import { WorkExperience } from "./components/work-experience";
@@ -16,13 +18,21 @@ export default function ResumePage() {
   );
   const sections = [
     { key: "summary", content: <Summary summary={RESUME_DATA.summary} /> },
+    { key: "skills", content: <Skills skills={RESUME_DATA.skills} /> },
     { key: "work", content: <WorkExperience work={RESUME_DATA.work} /> },
     {
       key: "education",
       content: <Education education={RESUME_DATA.education} />,
     },
-    { key: "skills", content: <Skills skills={RESUME_DATA.skills} /> },
+    {
+      key: "certifications",
+      content: <Certifications certifications={RESUME_DATA.certifications} />,
+    },
     { key: "projects", content: <Projects projects={RESUME_DATA.projects} /> },
+    {
+      key: "references",
+      content: <References references={RESUME_DATA.references} />,
+    },
   ] as const;
 
   return (

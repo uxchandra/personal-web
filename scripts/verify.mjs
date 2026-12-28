@@ -316,7 +316,6 @@ const checks = [
     "tag separators keep the dot on the tag's line",
     () => {
       const tagLists = {
-        "List of skills": [RESUME_DATA.skills],
         "Technologies used": [
           ...RESUME_DATA.work.map(({ badges }) => badges),
           ...RESUME_DATA.projects.map(({ techStack }) => techStack),
