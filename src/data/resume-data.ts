@@ -7,7 +7,7 @@ export const RESUME_DATA: ResumeData = {
   locationLink: "https://www.google.com/maps/place/Bekasi",
   about: "IT | Software Developer | DevOps",
   summary:
-    "I have 2 years of experience in the field of Software Development in the automotive industry. My expertise involves developing the end-to-end web applications such as formulating needs analysis, designing databases, user interfaces, and delivering internal systems that support daily business operations, using several technologies such as Laravel, PHP, JavaScript, React, MySQL, and many more. I also handle DevOps tasks ranging from version control with Git to application deployment and server maintenance. I am a tech savvy person. Skilled & fast in learning new technologies and turning user needs into practical digital solutions.",
+    "Software developer with nearly 2 years of experience building internal web systems for an automotive manufacturer. I handle the full process, from needs analysis and database design to deployment, mainly with Laravel, Express, React, and MySQL.",
   avatar,
   // Change this to the real address once the site is deployed.
   siteUrl: "https://chandraa.dev",
@@ -67,12 +67,12 @@ export const RESUME_DATA: ResumeData = {
       start: "Feb 2026",
       end: null,
       highlights: [
-        "Identifying user needs through discussions and direct observation of the workflow.",
-        "Developing a system plan consists of objective, business process flow, database structure, user interface, user roles, and access permissions.",
-        "Designing and developing web-based internal systems (including digital approval, purchasing, and supplier invoicing) using Laravel, React, and MySQL to support the daily operations of an automotive stamping parts manufacturer.",
-        "Managing source code with Git and GitHub, and handling application deployment and server maintenance to ensure all systems work well.",
-        "Facilitating the digitalization of purchasing and invoicing processes, from purchase orders and goods receipt to invoice submission by suppliers.",
-        "Developing supporting features for several needs such as barcode and QR code scanning, label and document printing, PDF and Excel reports, multi-level approval, stock taking, department budgeting, activity logs, role-based access, monitoring dashboards, and many more.",
+        "Identify user needs through discussions and direct observation of the workflow.",
+        "Plan each system, covering its objective, business process flow, database structure, user interface, user roles, and access permissions.",
+        "Design and build web-based internal systems (including digital approval, purchasing, and supplier invoicing) using Laravel, React, and MySQL to support the daily operations of an automotive stamping parts manufacturer.",
+        "Manage source code with Git and GitHub, and handle application deployment and server maintenance to keep all systems running well.",
+        "Digitize purchasing and invoicing processes, from purchase orders and goods receipt to invoice submission by suppliers.",
+        "Build supporting features such as barcode and QR code scanning, label and document printing, PDF and Excel reports, multi-level approval, stock taking, department budgeting, activity logs, role-based access, and monitoring dashboards.",
       ],
     },
     {
@@ -83,12 +83,12 @@ export const RESUME_DATA: ResumeData = {
       start: "Feb 2025",
       end: "Feb 2026",
       highlights: [
-        "Learning the workflow of related departments as the basis for system development.",
-        "Designing database structures and user interfaces for new web-based systems.",
-        "Developing a warehouse management system using Laravel and MySQL, covering incoming goods, outgoing goods, stock history, and stock reports.",
-        "Developing an order monitoring system using Laravel to help related departments track the progress of each order in one place.",
-        "Developing a machine monitoring system using Laravel to provide machine information that is easier to access and follow up.",
-        "Conducting system testing, fixing bugs, and making continuous improvements to the systems based on feedback from the users.",
+        "Studied the workflow of related departments as the basis for system development.",
+        "Designed database structures and user interfaces for new web-based systems.",
+        "Built a warehouse management system using Laravel and MySQL, covering incoming goods, outgoing goods, stock history, and stock reports.",
+        "Built an order monitoring system using Laravel to help related departments track the progress of each order in one place.",
+        "Built a machine monitoring system using Laravel to provide machine information that is easier to access and follow up.",
+        "Tested systems, fixed bugs, and made continuous improvements based on user feedback.",
       ],
     },
   ],
@@ -128,14 +128,14 @@ export const RESUME_DATA: ResumeData = {
   ],
   // Empty sections are hidden. Add entries here to show side projects.
   projects: [],
-  references: "Contact person available by request",
+  references: "",
 };
 
 export const SECTION_TITLES = {
   summary: "Profile Summary",
   skills: "Competencies & Abilities",
-  work: "Working Experiences",
-  education: "Education Background",
+  work: "Work Experience",
+  education: "Education",
   certifications: "Certifications",
   projects: "Side projects",
   references: "References",

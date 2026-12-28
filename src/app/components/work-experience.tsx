@@ -49,7 +49,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
   return (
     <>
       <div className="space-y-1 print:space-y-0.5">
-        <div className="flex items-baseline justify-between gap-x-2">
+        <div className="flex items-baseline justify-between gap-x-2 max-sm:flex-col max-sm:gap-y-1">
           <h3 className="text-sm font-medium leading-snug print:leading-none">
             <CompanyLink company={company} link={link} />
             {location && (
@@ -65,7 +65,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
           {title}
         </h4>
       </div>
-      <div className="mt-1.5 text-pretty text-xs text-body print:mt-0.5 print:text-[10px] print:leading-tight">
+      <div className="mt-1.5 text-pretty text-xs text-body max-sm:text-sm print:mt-0.5 print:text-[10px] print:leading-tight">
         {description}
         {highlights && highlights.length > 0 && (
           <ul className="list-outside list-disc space-y-0.5 pl-4 print:space-y-0">
