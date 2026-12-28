@@ -102,10 +102,19 @@ export function Header() {
   const contactLinks = getContactLinks(RESUME_DATA);
 
   return (
-    <header className="flex items-center justify-between gap-x-4">
-      <div className="flex-1 space-y-1.5 print:space-y-1">
+    <header className="flex flex-col items-center text-center">
+      <Image
+        className="size-28 shrink-0 rounded-full bg-muted object-cover ring-1 ring-border print:size-12"
+        src={RESUME_DATA.avatar}
+        alt={`${RESUME_DATA.name}'s profile picture`}
+        width={112}
+        height={112}
+        preload={true}
+      />
+
+      <div className="mt-4 flex flex-col items-center space-y-1.5 print:mt-1 print:space-y-0.5">
         <h1
-          className="font-pixel text-[28px] leading-none sm:text-[32px]"
+          className="font-pixel text-[28px] leading-none print:text-[20px] sm:text-[32px]"
           id="resume-name"
         >
           {RESUME_DATA.name}
@@ -123,15 +132,6 @@ export function Header() {
 
         <PrintContact links={contactLinks} />
       </div>
-
-      <Image
-        className="size-28 shrink-0 print:size-20 rounded-full bg-muted object-cover ring-1 ring-muted"
-        src={RESUME_DATA.avatar}
-        alt={`${RESUME_DATA.name}'s profile picture`}
-        width={112}
-        height={112}
-        preload={true}
-      />
     </header>
   );
 }
