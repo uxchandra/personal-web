@@ -69,10 +69,10 @@ export function Projects({ projects }: ProjectsProps) {
   return (
     <Section
       title={SECTION_TITLES.projects}
-      titleId="side-projects"
+      titleId="projects-section"
       className="scroll-mb-16"
     >
-      <div className="grid grid-cols-1 gap-x-6 gap-y-8 md:grid-cols-2 lg:grid-cols-3 print:grid-cols-3 print:gap-4">
+      <div className="grid grid-cols-1 gap-x-6 gap-y-8 md:grid-cols-2 print:grid-cols-2 print:gap-4">
         {projects.map((project) => (
           <article key={project.title} className="print:break-inside-avoid">
             <ProjectItem project={project} />

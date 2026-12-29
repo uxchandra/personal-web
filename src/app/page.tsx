@@ -24,11 +24,11 @@ export default function ResumePage() {
       key: "education",
       content: <Education education={RESUME_DATA.education} />,
     },
+    { key: "projects", content: <Projects projects={RESUME_DATA.projects} /> },
     {
       key: "certifications",
       content: <Certifications certifications={RESUME_DATA.certifications} />,
     },
-    { key: "projects", content: <Projects projects={RESUME_DATA.projects} /> },
     {
       key: "references",
       content: <References references={RESUME_DATA.references} />,

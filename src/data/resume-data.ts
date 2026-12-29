@@ -67,12 +67,10 @@ export const RESUME_DATA: ResumeData = {
       start: "Feb 2026",
       end: null,
       highlights: [
-        "Identify user needs through discussions and direct observation of the workflow.",
-        "Plan each system, covering its objective, business process flow, database structure, user interface, user roles, and access permissions.",
-        "Design and build web-based internal systems (including digital approval, purchasing, and supplier invoicing) using Laravel, React, and MySQL to support the daily operations of an automotive stamping parts manufacturer.",
-        "Manage source code with Git and GitHub, and handle application deployment and server maintenance to keep all systems running well.",
-        "Digitize purchasing and invoicing processes, from purchase orders and goods receipt to invoice submission by suppliers.",
-        "Build supporting features such as barcode and QR code scanning, label and document printing, PDF and Excel reports, multi-level approval, stock taking, department budgeting, activity logs, role-based access, and monitoring dashboards.",
+        "Analyze user needs and plan system solutions.",
+        "Design and build web-based internal systems.",
+        "Digitize manual business processes across departments.",
+        "Handle application deployment and server maintenance.",
       ],
     },
     {
@@ -83,12 +81,10 @@ export const RESUME_DATA: ResumeData = {
       start: "Feb 2025",
       end: "Feb 2026",
       highlights: [
-        "Studied the workflow of related departments as the basis for system development.",
-        "Designed database structures and user interfaces for new web-based systems.",
-        "Built a warehouse management system using Laravel and MySQL, covering incoming goods, outgoing goods, stock history, and stock reports.",
-        "Built an order monitoring system using Laravel to help related departments track the progress of each order in one place.",
-        "Built a machine monitoring system using Laravel to provide machine information that is easier to access and follow up.",
-        "Tested systems, fixed bugs, and made continuous improvements based on user feedback.",
+        "Studied department workflows as a basis for system development.",
+        "Designed databases and user interfaces.",
+        "Built internal web applications for warehouse and production needs.",
+        "Tested, fixed, and improved systems based on user feedback.",
       ],
     },
   ],
@@ -127,8 +123,23 @@ export const RESUME_DATA: ResumeData = {
       description: "Front-End and Backend Development, API Integration",
     },
   ],
-  // Empty sections are hidden. Add entries here to show side projects.
-  projects: [],
+  // Empty sections are hidden.
+  projects: [
+    {
+      title: "SmartKos",
+      techStack: ["Next.js", "React", "Tailwind CSS"],
+      description:
+        "Boarding house rental website covering multiple cities, with room search, online rental applications, and a tenant dashboard for bills and payment history.",
+      link: "https://smart-kos-one.vercel.app/",
+    },
+    {
+      title: "Triple Seven Rent Car",
+      techStack: ["React", "Vite", "Tailwind CSS"],
+      description:
+        "Car rental website for a Cikarang-based business, with a filterable car catalog, daily rates, rental date selection, and booking confirmation via WhatsApp.",
+      link: "https://rent-car-69wi.vercel.app/",
+    },
+  ],
   references: "",
 };
 
@@ -138,6 +149,6 @@ export const SECTION_TITLES = {
   work: "Work Experience",
   education: "Education",
   certifications: "Certifications",
-  projects: "Side projects",
+  projects: "Projects",
   references: "References",
 } satisfies Partial<Record<keyof ResumeData, string>>;
