@@ -1,6 +1,6 @@
 import type { StaticImageData } from "next/image";
 
-export type SocialIcon = "github" | "linkedin" | "x";
+export type SocialIcon = "github" | "linkedin" | "instagram" | "x";
 
 export interface SocialLink {
   name: string;

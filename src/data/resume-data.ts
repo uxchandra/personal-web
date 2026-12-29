@@ -20,11 +20,16 @@ export const RESUME_DATA: ResumeData = {
         url: "https://www.linkedin.com/in/chandratz/",
         icon: "linkedin",
       },
+      {
+        name: "Instagram",
+        url: "https://www.instagram.com/chandratz/",
+        icon: "instagram",
+      },
     ],
   },
   skills: [
     {
-      category: "Development Skills",
+      category: "Hard Skills",
       items: [
         "Needs Analysis",
         "Database Design",
@@ -35,16 +40,6 @@ export const RESUME_DATA: ResumeData = {
       ],
     },
     {
-      category: "Support Technical Skills",
-      items: [
-        "Application Deployment",
-        "Server Maintenance",
-        "Photo & Video Editing",
-        "Microsoft Office (Word, Excel, PowerPoint)",
-        "AI-Assisted Development",
-      ],
-    },
-    {
       category: "Soft Skills",
       items: [
         "Analytical Thinking",
@@ -52,10 +47,6 @@ export const RESUME_DATA: ResumeData = {
         "Teamwork",
         "Fast Learning",
       ],
-    },
-    {
-      category: "Languages",
-      items: ["Indonesian (Native)", "English (Intermediate)"],
     },
   ],
   work: [
